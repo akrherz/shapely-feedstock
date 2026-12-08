@@ -33,7 +33,7 @@ requirements:
     - geos
     - meson-python >=0.15.0,!=0.22.0
     - numpy
-    - pkg-config
+    - pkgconf
   run:
     - python
     - numpy >=1.26
